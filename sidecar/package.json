@@ -1,0 +1,9 @@
+{
+	"name": "workspace-browser-sidecar",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Content filtering sidecar for Workspace Browser (uBO core engine)",
+	"dependencies": {
+		"@gorhill/ubo-core": "latest"
+	}
+}

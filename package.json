@@ -1,0 +1,61 @@
+{
+	"name": "workspace-browser",
+	"displayName": "Workspace Browser",
+	"description": "An agentic browser inside VS Code — Playwright-powered, per-domain isolation, Claude-controllable",
+	"version": "0.3.0",
+	"publisher": "PLN",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": ["Other"],
+	"main": "./extension.js",
+	"activationEvents": [],
+	"contributes": {
+		"commands": [
+			{
+				"command": "workspaceBrowser.open",
+				"title": "Browser: Open Browser"
+			},
+			{
+				"command": "workspaceBrowser.openUrl",
+				"title": "Browser: Open URL"
+			},
+			{
+				"command": "workspaceBrowser.addBookmark",
+				"title": "Browser: Bookmark Current Page"
+			},
+			{
+				"command": "workspaceBrowser.toggleDarkMode",
+				"title": "Browser: Toggle Dark Mode"
+			}
+		],
+		"keybindings": [
+			{
+				"command": "workspaceBrowser.open",
+				"key": "shift+alt+w",
+				"mac": "shift+alt+w",
+				"when": "true"
+			}
+		],
+		"configuration": {
+			"title": "Workspace Browser",
+			"properties": {
+				"workspaceBrowser.homepage": {
+					"type": "string",
+					"default": "https://claude.ai",
+					"description": "Default homepage URL"
+				},
+				"workspaceBrowser.upstreamProxy": {
+					"type": "string",
+					"default": "",
+					"description": "Upstream HTTP proxy (e.g. http://proxy:8080)"
+				},
+				"workspaceBrowser.headless": {
+					"type": "boolean",
+					"default": true,
+					"description": "Run browser headless (embedded in VS Code tabs). Set to false for separate window mode."
+				}
+			}
+		}
+	}
+}

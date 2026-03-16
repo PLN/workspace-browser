@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+
+# Node/Bun
+node_modules/
+bun.lockb
+
+# Filter lists (downloaded at runtime)
+sidecar/lists/
+
+# VS Code workspace state
+.vscode/browser/
+
+# OS
+Thumbs.db
+.DS_Store
